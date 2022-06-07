@@ -1,4 +1,4 @@
-list of all available symbols
+## list of all available symbols
 
 ```lua
 letr = {
@@ -100,7 +100,7 @@ letr = {
 }
 ```
 
-acii symbols list
+## acii symbols list
 
 ```lua
 ascii = {
