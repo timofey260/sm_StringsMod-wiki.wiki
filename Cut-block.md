@@ -8,4 +8,5 @@ Example: cut "Test string!!" to "string" by cut from 6 to end 2 chars
 
 
 Input: String, blue Number(#0f2e91)(optional), red Number(#7c0000)(optional)
+
 Output: String
