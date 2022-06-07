@@ -17,4 +17,13 @@
 * [String cut](https://github.com/timofey260/sm_StringsMod-wiki/wiki/Cut-block)
 
 ## Text work
-* 
+* [Text replace](https://github.com/timofey260/sm_StringsMod-wiki/wiki/Text-replace)
+* [Text reverse](https://github.com/timofey260/sm_StringsMod-wiki/wiki/Text-reverse)
+* [Text UPPER](https://github.com/timofey260/sm_StringsMod-wiki/wiki/Text-UPPER)
+* [Text lower](https://github.com/timofey260/sm_StringsMod-wiki/wiki/Text-lower)
+* [Text repeat](https://github.com/timofey260/sm_StringsMod-wiki/wiki/Text-repeat)
+* [Text find](https://github.com/timofey260/sm_StringsMod-wiki/wiki/Text-find)
+* [Text longest](https://github.com/timofey260/sm_StringsMod-wiki/wiki/Text-Longest)
+* [Text shortest](https://github.com/timofey260/sm_StringsMod-wiki/wiki/Text-shortest)
+* [Text equal](https://github.com/timofey260/sm_StringsMod-wiki/wiki/Text-equal)
+
