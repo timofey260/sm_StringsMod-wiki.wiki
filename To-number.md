@@ -4,4 +4,4 @@ https://github.com/timofey260/sm_StringsMod-wiki/wiki/Symbols-list#list-of-all-a
 
 Input: String
 
-Output: Char(String)
+Output: Number
